@@ -19,7 +19,7 @@ Full-stack developer based in Tampa, FL. I build web apps, desktop tools, and th
 
 ## Background
 
-CS at the University of South Florida. Comfortable across WSL, Windows, and Linux (including the weird Pi-specific stuff). Cross-platform development is kind of my default setting.
+Graduated of University of South Florida. Comfortable across WSL, Windows, and Linux (including the weird Pi-specific stuff). Cross-platform development is kind of my default setting.
 
 ## Reach me
 
