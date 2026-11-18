@@ -1,37 +1,12 @@
-# Hi, I'm Patrick 👋
+# Patrick Gilhooley
 
-Full-stack developer based in Tampa, FL. I build web apps, desktop tools, and the occasional thing that plugs into a Raspberry Pi. I like taking a messy real-world problem, modeling it carefully, and shipping something people can actually use.
+Software developer in Tampa Bay. I build device controls in Python and C++, web apps in Django and TypeScript, and automated tests for both.
 
-## What I'm working on
+## Selected work
 
-- **[TabVision](https://github.com/pgil256/tab_vision)** — Electron + Flask app that transcribes guitar tabs from video by fusing Basic Pitch audio analysis with MediaPipe finger tracking.
-- **[Juntas Seguras](https://github.com/pgil256/juntas-seguras)** — Next.js 14 + MongoDB platform for managing community savings pools (ROSCAs), with MFA, Stripe Identity verification, and a full Jest + Playwright test suite. *[Live demo →](https://juntas-seguras.vercel.app)*
-- **[Pinellas Property Finder](https://github.com/pgil256/home_finder)** — Django + Celery + Redis pipeline that scrapes and merges property records from multiple Pinellas County data sources, with on-demand Excel/PDF exports. *[Live demo →](https://homefinder-jet.vercel.app)*
-- **[Weasel Entertainment System](https://github.com/pgil256/rpi-game)** — A 6-game arcade launcher in Pygame for the Raspberry Pi, with NES-style USB gamepad support.
+- **KneeSpa DRx** — I built the Python touchscreen software and C++ firmware for a knee-therapy prototype. The operator can adjust treatment settings and see pressure readings as the controller coordinates three motion axes. [Try the simulator](https://drx-simulator.patbuilds.dev/) · [Code](https://github.com/pgil256/drx-2.0)
+- **Pinellas Market Lens** — Homebuyers can look up a Pinellas County parcel, estimate their property taxes and compare nearby sales. A monthly import loads more than 437,000 county records into PostgreSQL so the Django app can serve indexed searches. [Live application](https://pinellasmarketlens.patbuilds.dev/) · [Code](https://github.com/pgil256/home_finder)
+- **Juntas Seguras** — I built a TypeScript and Next.js app for groups that pool their savings. Members track contributions and organizers record each payout. Jest and Playwright tests cover sign-in and pool workflows. [Live application](https://juntasseguras.patbuilds.dev/) · [Code](https://github.com/pgil256/juntas-seguras)
+- **TabVision** — TabVision turns an acoustic guitar recording into string-and-fret tablature. I used patterns in string overtones to distinguish the same pitch played on different strings, then measured the improvement on recordings from a held-out guitarist. [Code](https://github.com/pgil256/tab_vision) · [Engineering write-up](https://github.com/pgil256/tab_vision/blob/main/docs/NARRATIVE.md)
 
-## Tech I reach for
-
-**Languages:** Python, TypeScript / JavaScript, C++
-**Web:** Next.js, React, Django, Node, Astro, Tailwind
-**Data & infra:** PostgreSQL, MongoDB, Redis, Celery, Docker, GitHub Actions
-**Testing:** Jest, Playwright, Vitest, pytest
-**Hardware / embedded:** Arduino, Raspberry Pi, Pygame
-
-## Background
-
-Graduated of University of South Florida. Comfortable across WSL, Windows, and Linux (including the weird Pi-specific stuff). Cross-platform development is kind of my default setting.
-
-## Reach me
-
-- **LinkedIn:** [patrick-gilhooley-dev](https://www.linkedin.com/in/patrick-gilhooley-dev/)
-- **GitHub:** [@pgil256](https://github.com/pgil256)
-- **Location:** Tampa, FL
-
-## Other works
-
-- **Blog:** [pgil.256.github.io/blog](https://pgil256.github.io/blog/))
-- **Portfolio:** [[patbuilds.dev](https://www.patbuilds.dev/)
-
----
-
-*Open to full-time software engineering roles.*
+I’m interested in embedded software, web applications and test automation. [Portfolio](https://www.patbuilds.dev/) · [LinkedIn](https://www.linkedin.com/in/patrick-gilhooley-dev/) · [Blog](https://pgil256.github.io/blog/)
